@@ -3,6 +3,7 @@
 2. [How it works](#How-it-works)
 
 # What is RMS Config Service
+The config server privides a set of configurations from a Git repository to client applications. One advantage of a config server is there is no reconfiguration downtime meaning the services do not need to be rebuilt because configuration on the server are automatically reloaded after each change is committed in the Git repository.
 
 # How it works
 
